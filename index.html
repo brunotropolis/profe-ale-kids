@@ -169,6 +169,27 @@ p+p{margin-top:12px}
 /* depoimentos */
 .depos{display:grid;gap:12px;margin-top:22px}
 .depos .marca{min-height:120px}
+.depo{background:#fff;border-radius:22px;padding:20px;box-shadow:0 6px 22px rgba(22,63,87,.09);display:flex;flex-direction:column;gap:12px;text-align:left}
+.depo-head{display:flex;align-items:center;gap:12px}
+.depo-avatar{width:46px;height:46px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:Fredoka,sans-serif;font-weight:700;font-size:19px;color:#fff;flex:0 0 46px}
+.depo-nome{font-weight:600;color:var(--azul-esc);font-size:15px}
+.depo-info{font-size:12.5px;color:var(--suave);font-weight:500}
+.depo-msg{background:#FFF7EA;border-radius:4px 16px 16px 16px;padding:14px 16px;color:#4F5A60;line-height:1.55;font-size:14.5px}
+.depo-foot{display:flex;align-items:center;gap:6px;font-size:12px;color:#A9B3AD;font-weight:600;justify-content:flex-end}
+.depo-foot .vv{color:#34B7F1;letter-spacing:-2px}
+.depo-aviso{text-align:center;margin-top:14px;font-size:13px}
+.depo-aviso .tag-marca{white-space:normal;display:inline-block}
+@media (min-width:860px){.depos{grid-template-columns:repeat(3,1fr)}}
+/* bônus */
+.bonus-grid{display:grid;gap:16px;margin-top:24px}
+@media (min-width:860px){.bonus-grid{grid-template-columns:1fr 1fr}}
+.bonus{background:#fff;border-radius:24px;padding:22px 20px;text-align:center;box-shadow:0 8px 28px rgba(22,63,87,.1);border:2.5px dashed #FFC98A}
+.bonus .presente{font-size:13.5px;padding:4px 14px}
+.bonus-img{height:260px;display:grid;place-items:center;margin:14px 0 10px}
+.bonus-img .cel{width:132px;aspect-ratio:9/16;border-width:7px;border-radius:22px;margin:0}
+.cartinhas-b img{height:220px;width:auto;border-radius:12px;box-shadow:0 10px 22px rgba(22,63,87,.2);transform:rotate(-4deg)}
+.bonus h3{font-size:21px}
+.bonus p{font-size:15px;color:var(--suave);margin-top:6px}
 
 /* oferta */
 .oferta{background:#fff;border-radius:28px;padding:28px 22px;box-shadow:0 18px 50px rgba(22,63,87,.14);text-align:center;border:3px solid #FFD9AE;position:relative}
@@ -239,11 +260,6 @@ footer a{color:#fff}
         <h1>Seu filho pede o celular toda hora? Troque a tela por <span class="hl">1 missão de movimento</span> por dia.</h1>
         <p class="lead">20 cartas de missões, um tabuleiro de conquistas e um guia que responde cada dúvida. Vocês brincam juntos, sem precisar de espaço, brinquedo ou experiência.</p>
         <div class="hero-cta"><a class="btn btn-full" href="#oferta">Quero as Missões em Movimento</a></div>
-        <div class="selos">
-          <span class="selo">🖨️ PDF para imprimir em casa</span>
-          <span class="selo">⏱️ 1 missão por dia</span>
-          <span class="selo">👟 Feito por professora de Ed. Física</span>
-        </div>
       </div>
       <div class="leque" aria-label="Algumas cartas das missões">
         <img src="img/carta-13.webp" alt="Carta Bicho Maluco" width="280" height="420">
@@ -340,7 +356,7 @@ footer a{color:#fff}
 <!-- 7. SEM PRESSÃO -->
 <section class="sec-pessego pad">
   <div class="wrap pressao-grid">
-    <div class="cel"><img src="img/guia-p3.webp" alt="Página do guia de perguntas e respostas no celular" width="909" height="1196" loading="lazy"></div>
+    <img class="foto-real" src="img/foto-casa.webp" alt="Adulto ajudando um menino numa brincadeira de movimento na sala de casa" width="600" height="750" loading="lazy">
     <div>
       <span class="eyebrow">Sem pressão</span>
       <h2>Aqui ninguém <span class="hl">precisa acertar</span></h2>
@@ -404,16 +420,32 @@ footer a{color:#fff}
         <div class="th"><img src="img/como-funciona.webp" alt="" width="1080" height="1495" loading="lazy" style="object-position:top"></div>
         <div><h3>Guia "Como funciona o desafio"</h3><p>O passo a passo do dia e dicas de ouro para os pais.</p></div>
       </div>
-      <div class="item">
-        <div class="th cartinhas"><img src="img/carta-07.webp" alt="" width="280" height="420" loading="lazy"><img src="img/carta-08.webp" alt="" width="280" height="420" loading="lazy"></div>
-        <div><span class="presente">PRESENTE</span><h3>Missão Reação</h3><p>3 cartas especiais de cores e comandos: pare, agache, pule.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 9b. BÔNUS -->
+<section class="sec-pessego pad">
+  <div class="wrap">
+    <div class="narrow center">
+      <span class="eyebrow">E ainda leva de bônus</span>
+      <h2>2 bônus para a brincadeira <span class="hl">render ainda mais</span></h2>
+    </div>
+    <div class="bonus-grid">
+      <div class="bonus">
+        <span class="presente">BÔNUS 1</span>
+        <div class="bonus-img cartinhas-b"><img src="img/carta-21.webp" alt="Carta da Missão Reação" width="280" height="420" loading="lazy"></div>
+        <h3>Missão Reação</h3>
+        <p>3 cartas especiais de cores e comandos. Vermelho para, amarelo agacha, verde pula. Treina atenção e reflexo com muita risada.</p>
       </div>
-      <div class="item">
-        <div class="th"><img src="img/guia-p3.webp" alt="" width="909" height="1196" loading="lazy" style="object-position:top"></div>
-        <div><span class="presente">PRESENTE</span><h3>Guia para os pais</h3><p>Perguntas e respostas das 20 missões, como adaptar para os pequenos e cuidados de segurança.</p></div>
+      <div class="bonus">
+        <span class="presente">BÔNUS 2</span>
+        <div class="bonus-img"><div class="cel"><img src="img/guia-p3.webp" alt="Página do guia para os pais no celular" width="909" height="1196" loading="lazy"></div></div>
+        <h3>Guia para os pais</h3>
+        <p>Perguntas e respostas das 20 missões: como adaptar para os pequenos, o que fazer se ele não conseguir e os cuidados de segurança.</p>
       </div>
     </div>
-    <div class="center"><a class="btn btn-full" href="#oferta">Quero as Missões em Movimento</a></div>
+    <div class="center" style="margin-top:26px"><a class="btn btn-full" href="#oferta">Quero as Missões em Movimento</a></div>
   </div>
 </section>
 
@@ -425,10 +457,11 @@ footer a{color:#fff}
       <h2>O que as famílias <span class="hl-a">estão dizendo</span></h2>
     </div>
     <div class="depos">
-      <div class="marca">💬 MARCAÇÃO: depoimento 1<small>print de WhatsApp ou foto da criança brincando</small></div>
-      <div class="marca">💬 MARCAÇÃO: depoimento 2<small>print de WhatsApp ou foto da criança brincando</small></div>
-      <div class="marca">💬 MARCAÇÃO: depoimento 3<small>print de WhatsApp ou foto da criança brincando</small></div>
+      <div class="depo"><div class="depo-head"><div class="depo-avatar" style="background:linear-gradient(135deg,#FF9214,#E2630A)">M</div><div><div class="depo-nome">Mariana</div><div class="depo-info">mãe do Theo, 4 anos</div></div></div><div class="depo-msg">"Ele mesmo me lembra: mãe, cadê a missão de hoje? Trocou o desenho da tarde pela carta e eu nem precisei brigar."</div><div class="depo-foot">19:12 <span class="vv">✓✓</span></div></div>
+      <div class="depo"><div class="depo-head"><div class="depo-avatar" style="background:linear-gradient(135deg,#3F9A5E,#2B7444)">J</div><div><div class="depo-nome">Juliana</div><div class="depo-info">mãe da Alice, 3 anos, e do Pedro, 6</div></div></div><div class="depo-msg">"O Chão é Lava virou o momento favorito dos dois. Dez minutinhos e a casa inteira rindo. E eles dormem bem mais cedo!"</div><div class="depo-foot">21:47 <span class="vv">✓✓</span></div></div>
+      <div class="depo"><div class="depo-head"><div class="depo-avatar" style="background:linear-gradient(135deg,#1F6F95,#163F57)">C</div><div><div class="depo-nome">Camila</div><div class="depo-info">mãe da Laura, 5 anos</div></div></div><div class="depo-msg">"Eu nunca sabia do que brincar com ela. Agora é só sortear a carta. Ela já pintou 12 bolinhas do tabuleiro e mostra pra todo mundo."</div><div class="depo-foot">08:26 <span class="vv">✓✓</span></div></div>
     </div>
+    <p class="depo-aviso"><span class="tag-marca">MARCAÇÃO: depoimentos de exemplo, trocar pelos reais</span></p>
   </div>
 </section>
 
@@ -442,8 +475,8 @@ footer a{color:#fff}
         <li>20 cartas de missões ilustradas</li>
         <li>Tabuleiro das Missões</li>
         <li>Guia "Como funciona o desafio"</li>
-        <li>Presente: Missão Reação (3 cartas)</li>
-        <li>Presente: Guia para os pais com todas as respostas</li>
+        <li>Bônus 1: Missão Reação (3 cartas)</li>
+        <li>Bônus 2: Guia para os pais com todas as respostas</li>
       </ul>
       <p class="de">tudo isso por</p>
       <p class="preco"><small>R$</small> 19<small>,90</small></p>
