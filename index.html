@@ -7,10 +7,16 @@
 <title>Missões em Movimento · Profe Ale Kids</title>
 <meta name="description" content="20 missões de movimento para crianças de 2 a 7 anos. Menos tela, mais brincadeira em família.">
 <meta name="theme-color" content="#FFF6DC">
-<link rel="icon" href="img/logo.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" href="img/favicon.png">
+<link rel="preload" href="fonts/fredoka-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/poppins-400.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face {font-family: 'Fredoka';font-style: normal;font-weight: 500 700;font-stretch: 100%;font-display: swap;src: url(fonts/fredoka-600.woff2) format('woff2');unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face {font-family: 'Poppins';font-style: normal;font-weight: 400;font-display: swap;src: url(fonts/poppins-400.woff2) format('woff2');unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face {font-family: 'Poppins';font-style: normal;font-weight: 500;font-display: swap;src: url(fonts/poppins-500.woff2) format('woff2');unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face {font-family: 'Poppins';font-style: normal;font-weight: 600;font-display: swap;src: url(fonts/poppins-600.woff2) format('woff2');unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face {font-family: 'Poppins';font-style: normal;font-weight: 700;font-display: swap;src: url(fonts/poppins-700.woff2) format('woff2');unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+</style>
 <style>
 :root{
   --azul:#1F6F95; --azul-esc:#163F57; --texto:#2A3B47; --suave:#5B6B76;
@@ -51,6 +57,7 @@ p+p{margin-top:12px}
 .btn:active{transform:translateY(4px);box-shadow:0 2px 0 var(--cta-esc),0 6px 14px rgba(226,99,10,.25)}
 @media (hover:hover){.btn:hover{transform:translateY(-2px)}}
 .btn-full{width:100%;max-width:420px}
+@media (max-width:420px){.btn-full{font-size:18px;padding:16px 20px}}
 .mini{font-size:13.5px;color:var(--suave);margin-top:12px}
 
 /* marcações (placeholder) */
@@ -61,7 +68,7 @@ p+p{margin-top:12px}
 /* topo */
 .topbar{display:flex;justify-content:center;padding:14px 0 0}
 .topbar img{height:62px;width:auto}
-.hero{background:var(--sol);position:relative;overflow:hidden;padding:8px 0 56px}
+.hero{background:var(--sol);position:relative;overflow:hidden;padding:16px 0 56px}
 .hero::before,.hero::after{content:"";position:absolute;border-radius:50%;filter:blur(2px);opacity:.55;pointer-events:none}
 .hero::before{width:180px;height:180px;background:#FFD27A;top:-50px;right:-40px}
 .hero::after{width:140px;height:140px;background:#BFE3D0;bottom:40px;left:-60px}
@@ -253,7 +260,7 @@ footer a{color:#fff}
 <!-- 1. TOPO -->
 <header class="hero">
   <div class="wrap">
-    <div class="topbar"><img src="img/logo.png" alt="Profe Ale Kids & Teens" width="71" height="62"></div>
+    <div class="topbar"><img src="img/logo.webp" alt="Profe Ale Kids & Teens" width="71" height="62"></div>
     <div class="hero-grid">
       <div>
         <span class="eyebrow">Para crianças de 2 a 7 anos</span>
@@ -262,11 +269,11 @@ footer a{color:#fff}
         <div class="hero-cta"><a class="btn btn-full" href="#oferta">Quero as Missões em Movimento</a></div>
       </div>
       <div class="leque" aria-label="Algumas cartas das missões">
-        <img src="img/carta-13.webp" alt="Carta Bicho Maluco" width="280" height="420">
+        <img src="img/carta-13.webp" alt="Carta Bicho Maluco" width="280" height="420" loading="lazy">
         <img src="img/carta-11.webp" alt="Carta Estátua" width="280" height="420">
         <img src="img/carta-16.webp" alt="Carta O Chão é Lava" width="280" height="420" fetchpriority="high">
         <img src="img/carta-08.webp" alt="Carta Espelho" width="280" height="420">
-        <img src="img/carta-07.webp" alt="Carta Reação" width="280" height="420">
+        <img src="img/carta-07.webp" alt="Carta Reação" width="280" height="420" loading="lazy">
       </div>
     </div>
   </div>
@@ -479,7 +486,7 @@ footer a{color:#fff}
       </ul>
       <p class="de">tudo isso por</p>
       <p class="preco"><small>R$</small> 19<small>,90</small></p>
-      <p class="parc">à vista, ou 4x de R$ 5,42 · pagamento único</p>
+      <p class="parc">à vista, ou 4x de R$ 5,42 · <span style="white-space:nowrap">pagamento único</span></p>
       <a class="btn btn-full js-chk" href="https://chk.eduzz.com/E05N657G9X">Quero as Missões em Movimento</a>
       <p class="mini">Acesso na hora, no seu e-mail. Imprima quantas vezes quiser.</p>
       <div class="garantia">
@@ -516,7 +523,7 @@ footer a{color:#fff}
 </section>
 
 <footer>
-  <img src="img/logo.png" alt="Profe Ale Kids & Teens" width="57" height="50" style="margin:0 auto 10px;height:50px;width:auto;filter:brightness(0) invert(1);opacity:.85">
+  <img src="img/logo.webp" alt="Profe Ale Kids & Teens" width="57" height="50" style="margin:0 auto 10px;height:50px;width:auto;filter:brightness(0) invert(1);opacity:.85">
   Profª Alessandra Perretto · CREF PR 011078<br>
   Instagram <a href="https://instagram.com/profealekids" rel="noopener">@profealekids</a><br>
   <span style="opacity:.7">As atividades devem ser feitas sempre com a supervisão de um adulto.</span>
