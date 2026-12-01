@@ -1,0 +1,516 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Missões em Movimento · Profe Ale Kids</title>
+<meta name="description" content="20 missões de movimento para crianças de 2 a 7 anos. Menos tela, mais brincadeira em família.">
+<meta name="theme-color" content="#FFF6DC">
+<link rel="icon" href="img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --azul:#1F6F95; --azul-esc:#163F57; --texto:#2A3B47; --suave:#5B6B76;
+  --laranja:#FF9214; --cta:#E2630A; --cta-esc:#C9540A; --verde:#3F9A5E;
+  --creme:#FFFBF3; --sol:#FFF4D6; --menta:#EAF6EE; --ceu:#E9F4FA; --pessego:#FFF0E2; --lavanda:#F1ECFB;
+  --rosa:#FF4F8B; --turquesa:#14A89A; --roxo:#7A55D6;
+  --r:22px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{font-family:Poppins,system-ui,sans-serif;color:var(--texto);background:var(--creme);line-height:1.6;font-size:16.5px;-webkit-tap-highlight-color:transparent;overflow-x:hidden}
+img{max-width:100%;height:auto;display:block}
+h1,h2,h3{font-family:Fredoka,Poppins,sans-serif;color:var(--azul-esc);line-height:1.15;font-weight:700}
+h2{font-size:clamp(28px,7vw,40px);margin-bottom:14px}
+h3{font-size:20px;font-weight:600}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.narrow{max-width:680px;margin:0 auto}
+.pad{padding:60px 0}
+.center{text-align:center}
+.eyebrow{display:inline-block;font-family:Fredoka,sans-serif;font-weight:600;font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:var(--cta-esc);background:#fff;border:2px solid #FFD9AE;padding:5px 14px;border-radius:999px;margin-bottom:14px}
+.hl{color:var(--laranja)}
+.hl-v{color:var(--verde)}
+.hl-a{color:var(--azul)}
+p+p{margin-top:12px}
+.lead{font-size:18px;color:var(--suave)}
+
+/* fundos alternados */
+.sec-sol{background:var(--sol)}
+.sec-creme{background:var(--creme)}
+.sec-menta{background:var(--menta)}
+.sec-ceu{background:var(--ceu)}
+.sec-pessego{background:var(--pessego)}
+.sec-azul{background:linear-gradient(160deg,#1F6F95,#174E6C);color:#fff}
+.sec-azul h2,.sec-azul h3{color:#fff}
+
+/* botao */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--cta);color:#fff;font-family:Fredoka,sans-serif;font-weight:600;font-size:20px;text-decoration:none;padding:17px 30px;border-radius:999px;box-shadow:0 6px 0 var(--cta-esc),0 12px 24px rgba(226,99,10,.28);transition:transform .15s ease,box-shadow .15s ease;user-select:none;-webkit-user-select:none;text-align:center;line-height:1.2}
+.btn:active{transform:translateY(4px);box-shadow:0 2px 0 var(--cta-esc),0 6px 14px rgba(226,99,10,.25)}
+@media (hover:hover){.btn:hover{transform:translateY(-2px)}}
+.btn-full{width:100%;max-width:420px}
+.mini{font-size:13.5px;color:var(--suave);margin-top:12px}
+
+/* marcações (placeholder) */
+.marca{border:2.5px dashed #F0A04B;background:repeating-linear-gradient(45deg,#FFF8EE,#FFF8EE 12px,#FFF2E0 12px,#FFF2E0 24px);color:#B5600E;border-radius:16px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-family:Fredoka,sans-serif;font-weight:600;font-size:15px;padding:16px;gap:4px}
+.marca small{font-family:Poppins,sans-serif;font-weight:400;font-size:12.5px;color:#C47A35}
+.tag-marca{background:#FFE7C7;color:#A4520A;border-radius:6px;padding:1px 7px;font-weight:600;white-space:nowrap}
+
+/* topo */
+.topbar{display:flex;justify-content:center;padding:14px 0 0}
+.topbar img{height:62px;width:auto}
+.hero{background:var(--sol);position:relative;overflow:hidden;padding:8px 0 56px}
+.hero::before,.hero::after{content:"";position:absolute;border-radius:50%;filter:blur(2px);opacity:.55;pointer-events:none}
+.hero::before{width:180px;height:180px;background:#FFD27A;top:-50px;right:-40px}
+.hero::after{width:140px;height:140px;background:#BFE3D0;bottom:40px;left:-60px}
+.hero-grid{display:grid;gap:22px;position:relative;z-index:1}
+.hero h1{font-size:clamp(31px,8.4vw,52px);margin:6px 0 14px}
+.hero .lead{font-size:17.5px}
+.selos{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.selo{background:#fff;border-radius:999px;padding:7px 13px;font-size:13.5px;font-weight:500;color:var(--azul-esc);box-shadow:0 2px 8px rgba(31,111,149,.08)}
+.hero-cta{margin-top:22px}
+
+/* leque de cartas */
+.leque{position:relative;width:100%;height:330px;margin:4px auto 0;max-width:430px}
+.leque img{position:absolute;width:44%;left:28%;top:20px;border-radius:14px;box-shadow:0 14px 28px rgba(22,63,87,.22);transform-origin:50% 120%}
+.leque img:nth-child(1){transform:rotate(-24deg) translateX(-18%)}
+.leque img:nth-child(2){transform:rotate(-12deg) translateX(-8%)}
+.leque img:nth-child(3){transform:rotate(0) translateY(-10px);z-index:3}
+.leque img:nth-child(4){transform:rotate(12deg) translateX(8%);z-index:2}
+.leque img:nth-child(5){transform:rotate(24deg) translateX(18%);z-index:1}
+.leque img:nth-child(1){z-index:1}
+.leque img:nth-child(2){z-index:2}
+@media (max-width:859px){
+  .hero-cta{margin-top:26px}
+  .selos{justify-content:center;margin-top:20px}
+  .leque{height:360px}
+  .leque img{width:52%;left:24%}
+  .leque img:nth-child(1),.leque img:nth-child(5){display:none}
+  .leque img:nth-child(2){transform:rotate(-13deg) translateX(-30%)}
+  .leque img:nth-child(4){transform:rotate(13deg) translateX(30%)}
+}
+
+/* cards de dor */
+.dores{display:grid;gap:12px;margin:22px 0}
+.dor{background:#fff;border-radius:18px;padding:16px 18px;display:flex;gap:14px;align-items:flex-start;box-shadow:0 3px 14px rgba(22,63,87,.07)}
+.dor .ic{flex:0 0 42px;height:42px;border-radius:12px;display:grid;place-items:center;font-size:22px}
+.dor:nth-child(1) .ic{background:#FFE6EE}.dor:nth-child(2) .ic{background:#FFF0D6}.dor:nth-child(3) .ic{background:#E5F5EC}.dor:nth-child(4) .ic{background:#E6F1FA}
+.fecho{font-weight:500;color:var(--azul-esc)}
+
+/* virada */
+.virada-grid{display:grid;gap:24px;align-items:center}
+.foto-marca{aspect-ratio:4/5;width:100%}
+.foto-real{width:100%;max-width:420px;margin:0 auto;aspect-ratio:4/5;object-fit:cover;border-radius:24px;box-shadow:0 14px 34px rgba(22,63,87,.18);border:6px solid #fff}
+/* amostra de cartas */
+.amostra{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:440px;margin:22px auto 10px}
+.amostra img{border-radius:14px;box-shadow:0 8px 20px rgba(22,63,87,.16)}
+.amostra img:nth-child(1){transform:rotate(-2deg)}.amostra img:nth-child(2){transform:rotate(2deg)}.amostra img:nth-child(3){transform:rotate(1.5deg)}
+.surpresa{border-radius:14px;background:linear-gradient(160deg,var(--azul),var(--azul-esc));color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-family:Fredoka,sans-serif;font-weight:600;font-size:17px;padding:12px;transform:rotate(-1.5deg);box-shadow:0 8px 20px rgba(22,63,87,.2)}
+.surpresa b{font-size:46px;line-height:1;color:#FFD08A}
+.surpresa small{font-family:Poppins,sans-serif;font-weight:400;font-size:12.5px;opacity:.85;margin-top:6px}
+@media (min-width:860px){.amostra{grid-template-columns:repeat(4,1fr);max-width:860px}}
+/* em ação */
+.acao{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:30px}
+.acao img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:14px;border:3px solid rgba(255,255,255,.25)}
+.acao-leg{text-align:center;font-size:14px;opacity:.85;margin-top:10px}
+
+/* passos */
+.passos{display:grid;gap:12px;margin:24px 0}
+.passo{background:#fff;border-radius:18px;padding:16px 18px;display:flex;gap:14px;align-items:center;box-shadow:0 3px 14px rgba(22,63,87,.07)}
+.num{flex:0 0 44px;height:44px;border-radius:50%;display:grid;place-items:center;font-family:Fredoka,sans-serif;font-weight:700;font-size:22px;color:#fff}
+.passo:nth-child(1) .num{background:var(--roxo)}.passo:nth-child(2) .num{background:var(--turquesa)}.passo:nth-child(3) .num{background:var(--laranja)}.passo:nth-child(4) .num{background:var(--rosa)}
+.tab-img{border-radius:18px;box-shadow:0 10px 30px rgba(22,63,87,.15);background:#fff}
+.nota{background:#fff;border-left:5px solid var(--verde);border-radius:14px;padding:14px 16px;margin-top:18px;font-size:15.5px}
+
+/* carrossel */
+.carrossel{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:10px 20px 22px;margin:18px -20px 0;scrollbar-width:none;overscroll-behavior-x:contain}
+.carrossel::-webkit-scrollbar{display:none}
+.carrossel img{flex:0 0 62%;max-width:250px;scroll-snap-align:center;border-radius:16px;box-shadow:0 8px 20px rgba(22,63,87,.16)}
+.arraste{font-size:13.5px;color:var(--suave);text-align:center}
+.chips-nomes{display:flex;flex-wrap:wrap;gap:7px;justify-content:center;margin-top:16px}
+.chips-nomes span{background:#fff;border-radius:999px;padding:5px 12px;font-size:13px;font-weight:500;color:var(--azul-esc)}
+
+/* desenvolve */
+.dev{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:22px 0}
+.dev div{border-radius:16px;padding:16px 12px;text-align:center;font-family:Fredoka,sans-serif;font-weight:600;font-size:17px;color:var(--azul-esc)}
+.dev div b{display:block;font-size:28px;margin-bottom:2px}
+.dev div:nth-child(1){background:#E6F1FA}.dev div:nth-child(2){background:#FFF0D6}.dev div:nth-child(3){background:#E5F5EC}.dev div:nth-child(4){background:#FFE6EE}.dev div:nth-child(5){background:#F1ECFB}.dev div:nth-child(6){background:#E0F5F2}
+
+/* sem pressão: celular com guia */
+.pressao-grid{display:grid;gap:26px;align-items:center}
+.cel{width:min(250px,70%);margin:0 auto;border:10px solid #1B2730;border-radius:34px;overflow:hidden;box-shadow:0 18px 40px rgba(22,63,87,.25);background:#fff;aspect-ratio:9/17}
+.cel img{width:100%;height:100%;object-fit:cover;object-position:top}
+.perguntas{list-style:none;margin-top:16px;display:grid;gap:8px}
+.perguntas li{background:#fff;border-radius:12px;padding:10px 14px;font-size:15px;font-weight:500;color:var(--azul-esc)}
+.perguntas li::before{content:"💬 "}
+
+/* autora */
+.autora-grid{display:grid;gap:22px;align-items:center}
+.autora-foto{aspect-ratio:1/1;width:min(300px,80%);margin:0 auto;border-radius:50%;object-fit:cover;border:6px solid rgba(255,255,255,.9);box-shadow:0 14px 34px rgba(0,0,0,.25)}
+.credenciais{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.credenciais span{background:rgba(255,255,255,.14);border:1.5px solid rgba(255,255,255,.3);border-radius:999px;padding:6px 13px;font-size:13.5px;font-weight:500}
+.assin{font-family:Fredoka,sans-serif;font-weight:600;font-size:22px;margin-top:16px;color:#FFD08A}
+
+/* recebe */
+.itens{display:grid;gap:14px;margin:24px 0}
+.item{background:#fff;border-radius:20px;padding:14px;display:flex;gap:14px;align-items:center;box-shadow:0 3px 14px rgba(22,63,87,.07)}
+.item .th{flex:0 0 84px;height:84px;border-radius:14px;overflow:hidden;background:var(--sol);display:grid;place-items:center}
+.item .th img{width:100%;height:100%;object-fit:cover}
+.item .th.cartinhas{position:relative}
+.item .th.cartinhas img{position:absolute;width:52%;height:auto;border-radius:6px;box-shadow:0 3px 8px rgba(0,0,0,.18)}
+.item .th.cartinhas img:nth-child(1){transform:rotate(-12deg) translateX(-30%)}
+.item .th.cartinhas img:nth-child(2){transform:rotate(10deg) translateX(30%)}
+.item h3{font-size:18px}
+.item p{font-size:14.5px;color:var(--suave);margin-top:2px}
+.presente{display:inline-block;background:var(--rosa);color:#fff;font-family:Fredoka,sans-serif;font-weight:600;font-size:12.5px;letter-spacing:.06em;border-radius:999px;padding:2px 10px;margin-bottom:4px}
+
+/* depoimentos */
+.depos{display:grid;gap:12px;margin-top:22px}
+.depos .marca{min-height:120px}
+
+/* oferta */
+.oferta{background:#fff;border-radius:28px;padding:28px 22px;box-shadow:0 18px 50px rgba(22,63,87,.14);text-align:center;border:3px solid #FFD9AE;position:relative}
+.oferta .lista{list-style:none;text-align:left;margin:18px auto 20px;max-width:380px;display:grid;gap:8px}
+.oferta .lista li{padding-left:30px;position:relative;font-size:15.5px}
+.oferta .lista li::before{content:"✓";position:absolute;left:0;top:0;width:22px;height:22px;border-radius:50%;background:var(--verde);color:#fff;font-size:13px;font-weight:700;display:grid;place-items:center;margin-top:2px}
+.de{color:var(--suave);font-size:16px}
+.de s{opacity:.8}
+.preco{font-family:Fredoka,sans-serif;font-weight:700;color:var(--azul-esc);font-size:56px;line-height:1;margin:4px 0 4px}
+.preco small{font-size:22px}
+.parc{font-size:15px;color:var(--suave);margin-bottom:20px}
+.garantia{display:flex;gap:14px;align-items:center;text-align:left;background:var(--menta);border-radius:18px;padding:16px;margin-top:22px}
+.garantia .escudo{flex:0 0 56px;height:56px;border-radius:50%;background:var(--verde);color:#fff;display:grid;place-items:center;font-family:Fredoka,sans-serif;font-weight:700;font-size:15px;line-height:1;text-align:center}
+
+/* faq */
+.faq{margin-top:22px;display:grid;gap:10px}
+.faq details{background:#fff;border-radius:16px;box-shadow:0 3px 12px rgba(22,63,87,.06)}
+.faq summary{list-style:none;cursor:pointer;padding:16px 48px 16px 18px;font-weight:600;color:var(--azul-esc);position:relative;font-size:16px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:18px;top:50%;transform:translateY(-50%);font-size:24px;color:var(--laranja);transition:transform .2s ease}
+.faq details[open] summary::after{transform:translateY(-50%) rotate(45deg)}
+.faq details p{padding:0 18px 16px;color:var(--suave);font-size:15.5px}
+
+/* final */
+.final h2{font-size:clamp(28px,7vw,42px)}
+footer{background:var(--azul-esc);color:#C9D6DE;text-align:center;font-size:13px;padding:26px 20px calc(96px + env(safe-area-inset-bottom))}
+footer a{color:#fff}
+
+/* barra fixa */
+.barra{position:fixed;left:0;right:0;bottom:0;z-index:50;background:#fff;box-shadow:0 -6px 24px rgba(22,63,87,.15);padding:10px 16px calc(10px + env(safe-area-inset-bottom));display:flex;align-items:center;justify-content:space-between;gap:12px;transform:translateY(110%);transition:transform .3s cubic-bezier(.2,.8,.2,1)}
+.barra.on{transform:none}
+.barra .bp{font-family:Fredoka,sans-serif;font-weight:700;color:var(--azul-esc);font-size:22px;line-height:1.1}
+.barra .bp small{display:block;font-family:Poppins,sans-serif;font-weight:400;font-size:12px;color:var(--suave)}
+.barra .btn{font-size:17px;padding:13px 22px;box-shadow:0 4px 0 var(--cta-esc)}
+
+/* desktop */
+@media (min-width:860px){
+  body{font-size:17px}
+  .pad{padding:84px 0}
+  .hero{padding:10px 0 80px}
+  .hero-grid{grid-template-columns:1.05fr .95fr;align-items:center}
+  .leque{height:440px;max-width:520px}
+  .dores{grid-template-columns:1fr 1fr}
+  .virada-grid{grid-template-columns:1fr 1fr;gap:48px}
+  .como-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+  .carrossel{justify-content:flex-start;margin:18px 0 0;padding:10px 0 22px}
+  .carrossel img{flex-basis:220px}
+  .dev{grid-template-columns:repeat(3,1fr)}
+  .pressao-grid{grid-template-columns:.8fr 1.2fr;gap:48px}
+  .autora-grid{grid-template-columns:.8fr 1.2fr;gap:48px}
+  .itens{grid-template-columns:1fr 1fr}
+  .depos{grid-template-columns:repeat(3,1fr)}
+  .barra{display:none}
+  footer{padding-bottom:30px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<!-- 1. TOPO -->
+<header class="hero">
+  <div class="wrap">
+    <div class="topbar"><img src="img/logo.png" alt="Profe Ale Kids & Teens" width="71" height="62"></div>
+    <div class="hero-grid">
+      <div>
+        <span class="eyebrow">Para crianças de 2 a 7 anos</span>
+        <h1>Seu filho pede o celular toda hora? Troque a tela por <span class="hl">1 missão de movimento</span> por dia.</h1>
+        <p class="lead">20 cartas de missões, um tabuleiro de conquistas e um guia que responde cada dúvida. Vocês brincam juntos, sem precisar de espaço, brinquedo ou experiência.</p>
+        <div class="hero-cta"><a class="btn btn-full" href="#oferta">Quero as Missões em Movimento</a></div>
+        <div class="selos">
+          <span class="selo">🖨️ PDF para imprimir em casa</span>
+          <span class="selo">⏱️ 1 missão por dia</span>
+          <span class="selo">👟 Feito por professora de Ed. Física</span>
+        </div>
+      </div>
+      <div class="leque" aria-label="Algumas cartas das missões">
+        <img src="img/carta-13.webp" alt="Carta Bicho Maluco" width="280" height="420">
+        <img src="img/carta-11.webp" alt="Carta Estátua" width="280" height="420">
+        <img src="img/carta-16.webp" alt="Carta O Chão é Lava" width="280" height="420" fetchpriority="high">
+        <img src="img/carta-08.webp" alt="Carta Espelho" width="280" height="420">
+        <img src="img/carta-07.webp" alt="Carta Reação" width="280" height="420">
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- 2. VOCÊ RECONHECE -->
+<section class="sec-creme pad">
+  <div class="wrap narrow">
+    <span class="eyebrow">Você reconhece?</span>
+    <h2>A tela entrou na rotina e agora <span class="hl">ninguém sabe como tirar</span></h2>
+    <div class="dores">
+      <div class="dor"><div class="ic">📱</div><p>Você tira o celular e vem a birra. Devolve, e a culpa aparece.</p></div>
+      <div class="dor"><div class="ic">😮‍💨</div><p>Chega no fim do dia sem energia nenhuma para inventar brincadeira.</p></div>
+      <div class="dor"><div class="ic">⚡</div><p>Ele tem energia sobrando e a casa vira bagunça.</p></div>
+      <div class="dor"><div class="ic">💛</div><p>Você queria brincar mais com ele, mas não sabe por onde começar.</p></div>
+    </div>
+    <p class="fecho">Se alguma dessas cenas parece com a sua casa, eu preparei este material pensando em você.</p>
+  </div>
+</section>
+
+<!-- 3. A VIRADA -->
+<section class="sec-menta pad">
+  <div class="wrap virada-grid">
+    <div>
+      <span class="eyebrow">O que funciona</span>
+      <h2>O jeito mais leve de diminuir a tela é colocar uma <span class="hl-v">brincadeira no lugar dela</span></h2>
+      <p>Brigar pela tela cansa todo mundo. Quando existe uma missão esperando, no mesmo horário todo dia, a criança troca o desenho pela carta sem drama.</p>
+      <p>E o melhor: vocês brincam juntos. São poucos minutos que viram a parte favorita do dia dele.</p>
+    </div>
+    <img class="foto-real" src="img/foto-equilibrio.webp" alt="Menina se equilibrando numa almofada de equilíbrio com uma bolinha na mão" width="640" height="800" loading="lazy">
+  </div>
+</section>
+
+<!-- 4. COMO FUNCIONA -->
+<section class="sec-creme pad">
+  <div class="wrap como-grid">
+    <div>
+      <span class="eyebrow">Como funciona</span>
+      <h2>Sorteia a carta, brinca junto e <span class="hl">pinta a bolinha</span></h2>
+      <div class="passos">
+        <div class="passo"><div class="num">1</div><p>Embaralhe as cartas viradas para baixo.</p></div>
+        <div class="passo"><div class="num">2</div><p>Seu filho sorteia uma carta. A surpresa faz parte da graça.</p></div>
+        <div class="passo"><div class="num">3</div><p>Você lê, explica e brinca junto com ele.</p></div>
+        <div class="passo"><div class="num">4</div><p>Missão cumprida? Ele pinta a bolinha no tabuleiro.</p></div>
+      </div>
+      <div class="nota">1 missão por dia, 20 dias de jornada. Se levar 30 ou 40 dias, tudo bem: o importante é o movimento virar hábito longe das telas.</div>
+    </div>
+    <img class="tab-img" src="img/tabuleiro.webp" alt="Tabuleiro das Missões com 20 casas" width="1080" height="740" loading="lazy">
+  </div>
+</section>
+
+<!-- 5. CONHEÇA AS MISSÕES -->
+<section class="sec-sol pad">
+  <div class="wrap">
+    <div class="narrow center">
+      <span class="eyebrow">Conheça as missões</span>
+      <h2>20 missões para <span class="hl">pular, rir e gastar energia</span></h2>
+      <p>Cada carta traz a brincadeira e um desafio extra para quando ficar fácil. E ainda tem as 3 cartas da Missão Reação: vermelho para, amarelo agacha, verde pula.</p>
+    </div>
+    <div class="amostra">
+      <img src="img/carta-16.webp" alt="Carta O Chão é Lava" width="280" height="420" loading="lazy">
+      <img src="img/carta-13.webp" alt="Carta Bicho Maluco" width="280" height="420" loading="lazy">
+      <img src="img/carta-08.webp" alt="Carta Espelho" width="280" height="420" loading="lazy">
+      <div class="surpresa"><b>+16</b>missões surpresa<small>você descobre quando sortear 😉</small></div>
+    </div>
+    <p class="arraste">Alguns exemplos das cartas que vocês vão receber</p>
+  </div>
+</section>
+
+<!-- 6. DESENVOLVE -->
+<section class="sec-creme pad">
+  <div class="wrap narrow center">
+    <span class="eyebrow">Brincando, ele desenvolve</span>
+    <h2>Parece só brincadeira. <span class="hl-a">E é, para ele.</span></h2>
+    <div class="dev">
+      <div><b>🤸</b>Equilíbrio</div>
+      <div><b>🎯</b>Coordenação</div>
+      <div><b>👂</b>Atenção e escuta</div>
+      <div><b>↔️</b>Direita e esquerda</div>
+      <div><b>👏</b>Ritmo</div>
+      <div><b>💪</b>Confiança para tentar</div>
+    </div>
+    <p>Cada missão foi pensada por uma professora de Educação Física para trabalhar o corpo todo, de um jeito leve e divertido.</p>
+  </div>
+</section>
+
+<!-- 7. SEM PRESSÃO -->
+<section class="sec-pessego pad">
+  <div class="wrap pressao-grid">
+    <div class="cel"><img src="img/guia-p3.webp" alt="Página do guia de perguntas e respostas no celular" width="909" height="1196" loading="lazy"></div>
+    <div>
+      <span class="eyebrow">Sem pressão</span>
+      <h2>Aqui ninguém <span class="hl">precisa acertar</span></h2>
+      <p>Seu filho de 2 anos não vai ficar 10 segundos num pé só, e tudo bem. Para cada missão eu escrevi como adaptar para os pequenos e respondi as dúvidas que todo pai e mãe tem:</p>
+      <ul class="perguntas">
+        <li>E se ele não conseguir?</li>
+        <li>Posso segurar a mão dele?</li>
+        <li>E se ele tiver vergonha de imitar?</li>
+        <li>Crianças pequenas também conseguem?</li>
+      </ul>
+      <p style="margin-top:16px">Não precisa ser perfeito e não precisa fazer tudo de uma vez. Cada criança tem seu tempo.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 8. QUEM CRIOU -->
+<section class="sec-azul pad">
+  <div class="wrap autora-grid">
+    <img class="autora-foto" src="img/ale.webp" alt="Profe Ale sorrindo" width="600" height="600" loading="lazy">
+    <div>
+      <span class="eyebrow">Quem preparou as missões</span>
+      <h2>Oi, eu sou a Profe Ale</h2>
+      <p>Me chamo Alessandra Perretto. Sou professora de Educação Física, trabalho com crianças há mais de 20 anos e sou mãe de quatro meninas. Sei que a rotina é cheia de desafios e que nem sempre sobra tempo para brincar.</p>
+      <p>Criei estas missões para levar mais brincadeira, conexão e alegria para a casa de vocês. Porque eu acredito que a infância merece ser vivida com movimento.</p>
+      <div class="credenciais">
+        <span>CREF PR 011078</span>
+        <span>+20 anos com crianças</span>
+        <span>Mãe de 4 meninas</span>
+        <span>@profealekids</span>
+      </div>
+      <p class="assin">Com carinho, Profe Ale</p>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="acao">
+      <img src="img/acao-1.webp" alt="Profe Ale em aula com uma aluna" width="480" height="600" loading="lazy">
+      <img src="img/acao-3.webp" alt="Menino em atividade de lançar bolinha na areia" width="480" height="600" loading="lazy">
+      <img src="img/acao-4.webp" alt="Menina pulando entre bambolês no chão" width="480" height="600" loading="lazy">
+    </div>
+    <p class="acao-leg">Das aulas da Profe Ale para a sala da sua casa</p>
+  </div>
+</section>
+
+<!-- 9. O QUE VOCÊ RECEBE -->
+<section class="sec-creme pad">
+  <div class="wrap">
+    <div class="narrow center">
+      <span class="eyebrow">O que você recebe</span>
+      <h2>Tudo pronto para <span class="hl">imprimir e brincar</span> hoje</h2>
+    </div>
+    <div class="itens">
+      <div class="item">
+        <div class="th cartinhas"><img src="img/carta-16.webp" alt="" width="280" height="420" loading="lazy"><img src="img/carta-11.webp" alt="" width="280" height="420" loading="lazy"></div>
+        <div><h3>20 cartas de missões</h3><p>Ilustradas, com a brincadeira e um desafio extra em cada uma.</p></div>
+      </div>
+      <div class="item">
+        <div class="th"><img src="img/tabuleiro.webp" alt="" width="1080" height="740" loading="lazy"></div>
+        <div><h3>Tabuleiro das Missões</h3><p>O mural de conquistas: cada missão cumprida, uma bolinha pintada.</p></div>
+      </div>
+      <div class="item">
+        <div class="th"><img src="img/como-funciona.webp" alt="" width="1080" height="1495" loading="lazy" style="object-position:top"></div>
+        <div><h3>Guia "Como funciona o desafio"</h3><p>O passo a passo do dia e dicas de ouro para os pais.</p></div>
+      </div>
+      <div class="item">
+        <div class="th cartinhas"><img src="img/carta-07.webp" alt="" width="280" height="420" loading="lazy"><img src="img/carta-08.webp" alt="" width="280" height="420" loading="lazy"></div>
+        <div><span class="presente">PRESENTE</span><h3>Missão Reação</h3><p>3 cartas especiais de cores e comandos: pare, agache, pule.</p></div>
+      </div>
+      <div class="item">
+        <div class="th"><img src="img/guia-p3.webp" alt="" width="909" height="1196" loading="lazy" style="object-position:top"></div>
+        <div><span class="presente">PRESENTE</span><h3>Guia para os pais</h3><p>Perguntas e respostas das 20 missões, como adaptar para os pequenos e cuidados de segurança.</p></div>
+      </div>
+    </div>
+    <div class="center"><a class="btn btn-full" href="#oferta">Quero as Missões em Movimento</a></div>
+  </div>
+</section>
+
+<!-- 10. DEPOIMENTOS -->
+<section class="sec-ceu pad">
+  <div class="wrap">
+    <div class="narrow center">
+      <span class="eyebrow">Quem já brincou</span>
+      <h2>O que as famílias <span class="hl-a">estão dizendo</span></h2>
+    </div>
+    <div class="depos">
+      <div class="marca">💬 MARCAÇÃO: depoimento 1<small>print de WhatsApp ou foto da criança brincando</small></div>
+      <div class="marca">💬 MARCAÇÃO: depoimento 2<small>print de WhatsApp ou foto da criança brincando</small></div>
+      <div class="marca">💬 MARCAÇÃO: depoimento 3<small>print de WhatsApp ou foto da criança brincando</small></div>
+    </div>
+  </div>
+</section>
+
+<!-- 11. OFERTA -->
+<section class="sec-sol pad" id="oferta">
+  <div class="wrap narrow">
+    <div class="oferta">
+      <span class="eyebrow">Missões em Movimento</span>
+      <h2>Comece hoje a trocar a tela por brincadeira</h2>
+      <ul class="lista">
+        <li>20 cartas de missões ilustradas</li>
+        <li>Tabuleiro das Missões</li>
+        <li>Guia "Como funciona o desafio"</li>
+        <li>Presente: Missão Reação (3 cartas)</li>
+        <li>Presente: Guia para os pais com todas as respostas</li>
+      </ul>
+      <p class="de">tudo isso por</p>
+      <p class="preco"><small>R$</small> 19<small>,90</small></p>
+      <p class="parc">à vista, ou 4x de R$ 5,42 · pagamento único</p>
+      <a class="btn btn-full js-chk" href="https://chk.eduzz.com/E05N657G9X">Quero as Missões em Movimento</a>
+      <p class="mini">Acesso na hora, no seu e-mail. Imprima quantas vezes quiser.</p>
+      <div class="garantia">
+        <div class="escudo">7<br>dias</div>
+        <p><b>Garantia de 7 dias.</b> Se não gostar, é só pedir e devolvemos seu dinheiro. Sem perguntas.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 12. FAQ -->
+<section class="sec-creme pad">
+  <div class="wrap narrow">
+    <div class="center"><span class="eyebrow">Perguntas frequentes</span><h2>Ficou alguma dúvida?</h2></div>
+    <div class="faq">
+      <details><summary>Para qual idade é?</summary><p>Para crianças de 2 a 7 anos. Cada missão tem a versão para os menores no guia para os pais.</p></details>
+      <details><summary>Como eu recebo?</summary><p>Por e-mail, logo depois da compra, em PDF.</p></details>
+      <details><summary>Preciso imprimir?</summary><p>É o ideal. As cartas e o tabuleiro foram feitos para imprimir em casa ou na gráfica, e você pode imprimir quantas vezes quiser.</p></details>
+      <details><summary>Preciso de muito espaço ou de brinquedos?</summary><p>Não. Meias, um balde, fita no chão e uma música já bastam. Dá para brincar na sala.</p></details>
+      <details><summary>Quanto tempo leva por dia?</summary><p>Poucos minutos. Uma missão por dia é a meta, mas sem pressa: se levar 30 ou 40 dias, está tudo certo.</p></details>
+      <details><summary>Meu filho de 2 anos consegue?</summary><p>Sim, com você junto. O guia mostra como adaptar cada missão para os pequenos, com movimentos simples e seguros.</p></details>
+      <details><summary>Posso usar com mais de um filho?</summary><p>Pode, e fica ainda mais divertido. Várias missões são em dupla.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- 13. FINAL -->
+<section class="sec-sol pad final">
+  <div class="wrap narrow center">
+    <h2>Que tal transformar pequenos momentos em <span class="hl">grandes memórias?</span></h2>
+    <p class="lead">Escolham a primeira missão, chamem os pequenos e deixem a diversão começar.</p>
+    <div style="margin-top:22px"><a class="btn btn-full" href="#oferta">Quero as Missões em Movimento</a></div>
+  </div>
+</section>
+
+<footer>
+  <img src="img/logo.png" alt="Profe Ale Kids & Teens" width="57" height="50" style="margin:0 auto 10px;height:50px;width:auto;filter:brightness(0) invert(1);opacity:.85">
+  Profª Alessandra Perretto · CREF PR 011078<br>
+  Instagram <a href="https://instagram.com/profealekids" rel="noopener">@profealekids</a><br>
+  <span style="opacity:.7">As atividades devem ser feitas sempre com a supervisão de um adulto.</span>
+</footer>
+
+<div class="barra" id="barra" aria-hidden="true">
+  <div class="bp"><small>Missões em Movimento</small>R$ 19,90</div>
+  <a class="btn" href="#oferta">Quero agora</a>
+</div>
+
+<script>
+/* repassa utm_* e fbclid da página pro checkout da Eduzz */
+(function(){
+  var q=new URLSearchParams(location.search),p=new URLSearchParams();
+  q.forEach(function(v,k){if(/^utm_|^fbclid$|^src$/.test(k))p.set(k,v)});
+  if(!p.has('utm_source'))p.set('utm_source','pagina');
+  document.querySelectorAll('.js-chk').forEach(function(a){a.href=a.href.split('?')[0]+'?'+p.toString()});
+})();
+(function(){
+  var barra=document.getElementById('barra'),hero=document.querySelector('.hero'),oferta=document.getElementById('oferta');
+  if(!('IntersectionObserver' in window))return;
+  var heroFora=false,ofertaVis=false;
+  function up(){barra.classList.toggle('on',heroFora&&!ofertaVis)}
+  new IntersectionObserver(function(e){heroFora=!e[0].isIntersecting;up()}).observe(hero);
+  new IntersectionObserver(function(e){ofertaVis=e[0].isIntersecting;up()},{threshold:.25}).observe(oferta);
+})();
+</script>
+</body>
+</html>
